@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "Vim Web Scroller",
+    "version": "1.0.0",
+    "description": "Smooth scrolling with hjkl keys.",
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ]
+}
